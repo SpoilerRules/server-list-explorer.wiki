@@ -8,3 +8,4 @@ Welcome to the official wiki for [Server List Explorer](https://github.com/Spoil
   - [Prerequisites](Installation#prerequisites)
   - [Installation Steps](Installation#installation-steps)
   - [Troubleshooting](Installation#troubleshooting)
+- [Feature List](Feature-List)
