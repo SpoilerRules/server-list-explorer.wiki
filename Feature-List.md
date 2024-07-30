@@ -1,5 +1,3 @@
-# Feature List
-
 ## Overview
 Server List Explorer offers a comprehensive suite of features to manage and customize your Minecraft server list with ease and efficiency. Below is a detailed list of functionalities available in the application.
 
