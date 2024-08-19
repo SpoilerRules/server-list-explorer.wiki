@@ -12,6 +12,7 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
 - **Refresh Server Icons:** Refresh all server icons one by one using a convenient button.
 - **Reload Server File:** Reload the current server file at any time with a dedicated button.
 - **Save Data:** Forcefully save the current data held by the application to the server file via a button.
+- **Search Server Entries**: Locate specific server entries with a real-time search bar that filters results by server name.
 
 ### Create Server Entry
 - **New Entry:** Create a new server entry by entering the name, address, and a custom server icon.
