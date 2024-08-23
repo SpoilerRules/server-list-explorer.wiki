@@ -14,6 +14,13 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
 - **Save Data:** Forcefully save the current data held by the application to the server file via a button.
 - **Search Server Entries**: Locate specific server entries with a real-time search bar that filters results by server name.
 
+### Server File Backup
+- **Automatic Backup:** Automatically saves a snapshot of your `server.dat` file before any modifications are made to the active instance of the file.
+- **Asynchronous Operation:** All backup processes are performed asynchronously to avoid disrupting your workflow.
+- **Backup List Sorting:** Manage your backup list with sorting options by newest, oldest, largest size, or smallest size. By default, backups are sorted by newest.
+- **Accessible UI**: Simple and user-friendly interface for viewing and managing your backups.
+- **One-Click Wipe:** A button to completely wipe all backups if necessary.
+
 ### Create Server Entry
 - **New Entry:** Create a new server entry by entering the name, address, and a custom server icon.
 
