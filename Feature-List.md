@@ -33,9 +33,8 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
   - Rename server entry
   - Modify server address
   - Change server icon
-  - View MOTD
   - Copy entry in TOML format
-  - Copy name, address, icon (as image or base64), MOTD, and stripped MOTD (with color codes removed)
+  - Copy name, address, and icon (as image or base64)
   - Erase server icon
   - Delete server entry
 - **Hover Actions:** Copy server icon on hover.
