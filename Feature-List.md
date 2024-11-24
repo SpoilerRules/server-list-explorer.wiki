@@ -33,8 +33,9 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
   - Rename server entry
   - Modify server address
   - Change server icon
+  - View MOTD
   - Copy entry in TOML format
-  - Copy name, address, and icon as an image or base64 value
+  - Copy name, address, icon (as image or base64), MOTD, and stripped MOTD (with color codes removed)
   - Erase server icon
   - Delete server entry
 - **Hover Actions:** Copy server icon on hover.
@@ -52,6 +53,7 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
   - Ping display.
   - Server version tooltip on hover.
   - Player count display.
+  - MOTD (Message of the Day) display.
   - **Classic View:** This feature is not yet available and will show server details in a dialog.
 
 ### Settings Screen
