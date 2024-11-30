@@ -53,7 +53,7 @@ Server List Explorer offers a comprehensive suite of features to manage and cust
   - Server version tooltip on hover.
   - Player count display.
   - MOTD (Message of the Day) display.
-    - Options to copy and cut the MOTD text without color codes.
+    - Toggle color formatting and copy the MOTD text.
   - **Classic View:** This feature is not yet available and will show server details in a dialog.
 
 ### Settings Screen
