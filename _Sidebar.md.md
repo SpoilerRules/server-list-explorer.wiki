@@ -1,2 +1,2 @@
 * [[Introduction|Home]]
-* [[How to Install|Installing]]
+* [[How to Install Server List Explorer|Installing]]
