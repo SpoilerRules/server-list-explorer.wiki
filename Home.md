@@ -6,4 +6,4 @@ It has many advantages over managing your server list in the Minecraft client. B
 
 *This wiki is a work in progress, and parts of it may still be under construction.*
 
-- [Installing Server List Explorer](Installing.md)
+- [Installing Server List Explorer](Installing)
